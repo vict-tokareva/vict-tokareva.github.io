@@ -6,6 +6,5 @@ export default defineConfig({
   vite: {
     plugins: [tailwindcss()],
   },
-  site: 'https://cantatronic.github.io',
-  base: '/portfolio_page',
+  site: 'https://vict-tokareva.github.io',
 });
